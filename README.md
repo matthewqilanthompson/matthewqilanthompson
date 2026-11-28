@@ -17,6 +17,9 @@ I started in biology research. During internships at Oklahoma State University (
 
 I'm looking for data analyst, research data, data quality, health data and biology research roles where I can clean and organize data so others can use it. On one project an early model came back with a perfect score; instead of taking the win I went looking for the mistake, found leaked answer data, and re-validated until the number was real.
 
+- I used R and Excel to see how microbial counts on marine snow changed with depth. [See my research poster.](https://github.com/matthewqilanthompson/Data-Science-Portfolio/blob/master/projects/research/reu-marine-snow/REU-Marine-Snow-Poster-Thompson.pdf)
+- I used SQL to count visits by provider and organization in a set of synthetic health records. [Read my provider-utilization query.](https://github.com/matthewqilanthompson/Data-Science-Portfolio/blob/master/projects/database-systems/sql-nosql-databases-info579/sql/analytical_reports/7_1_provider_utilization.sql)
+
 ---
 
 ## <img src="assets/icons/education.png" width="32" height="32" alt=""> Education
