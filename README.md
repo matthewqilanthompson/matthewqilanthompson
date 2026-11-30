@@ -36,7 +36,7 @@ I'm looking for data analyst, research data, data quality, health data and biolo
 | Role | Organization | Focus |
 | ---- | ------------ | ----- |
 | Post-Baccalaureate Research Intern | Oklahoma State University, National Science Foundation (NSF) ON-RaMP postbaccalaureate research training program | 1 year of full-time research: used the R package `pavo` to clean and validate 174 raw spectral files, used statistical models in R (principal components analysis, linear models, mixed-effects Cox survival models, repeatability) on grasshopper coloration and behavior, and designed an AI-assisted Python data-entry tool; presented a poster at the 2024 Society for Integrative and Comparative Biology (SICB) conference; co-author of a manuscript under peer review |
-| Summer Research Intern, NSF Research Experiences for Undergraduates (REU) | Maryland Sea Grant | Selected from 400+ applicants; processed and counted 63 sample tubes of marine microbes from 4 m to 2,369 m deep, analyzed in R & Excel; extended into an Honors thesis · [poster and write-up](https://github.com/matthewqilanthompson/Data-Science-Portfolio/tree/master/projects/research/reu-marine-snow) |
+| Summer Research Intern, NSF Research Experiences for Undergraduates (REU) | Maryland Sea Grant | Selected from 400+ applicants; processed and counted 63 sample tubes of marine microbes from 4 m to 2,369 m deep, analyzed in R & Excel; extended into an Honors thesis, where negative controls revealed reagent contamination and I revised the summer conclusion · [poster and write-up](https://github.com/matthewqilanthompson/Data-Science-Portfolio/tree/master/projects/research/reu-marine-snow) |
 
 *Full work history on [LinkedIn](https://www.linkedin.com/in/matthewqilanthompson/).*
 
@@ -72,7 +72,7 @@ I'm looking for data analyst, research data, data quality, health data and biolo
 <sub>63 sample tubes · 4 m to 2,369 m · poster</sub>
 <p><code>R</code> <code>Excel</code> <code>Microscopy</code></p>
 <details><summary>Details</summary>
-<p>Processed and counted stored samples from a 2019 East Pacific Rise research cruise with DAPI staining and epifluorescence microscopy, and analyzed the counts in R and Excel. Found no correlation between particle size and abundance, and flagged deep-ocean measurements that did not match a published study (Bergauer et al. 2018), naming possible reagent contamination as one explanation.</p>
+<p>Processed and counted stored samples from a 2019 East Pacific Rise research cruise with DAPI staining and epifluorescence microscopy, and analyzed the counts in R and Excel. Found no correlation between particle size and abundance, and flagged deep-ocean measurements that did not match a published study (Bergauer et al. 2018), naming possible reagent contamination as one explanation. In my Honors thesis, negative controls (deionized-water blanks) held about a quarter of the particle-sample counts, so I revised that conclusion and recommended specific method changes.</p>
 </details>
 </td>
 <td width="50%" valign="top">
